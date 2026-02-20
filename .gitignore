@@ -1,0 +1,41 @@
+# --- Age of Empires II Specifics ---
+# Scripting and Logic
+*.rms
+*.xs
+*.per
+*.ai
+
+# Assets and Data
+*.sld
+*.dds
+*.wem
+*.bnk
+*.json
+*.jsonl
+*.xml
+*.txt
+*.dat
+*.bin
+*.png
+
+# Scenarios
+*.scx
+*.spn
+
+# --- Development & OS Clutter ---
+# Windows thumbnails and metadata
+Thumbs.db
+desktop.ini
+
+# Backup and Temporary files
+*.bak
+*.tmp
+*.old
+*.log
+
+# IDE / Editor specific (Dell/Windows environment)
+.vs/
+.vscode/
+*.suo
+*.user
+*.sln
